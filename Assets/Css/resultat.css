@@ -1,0 +1,83 @@
+/* COLOR BASE */
+:root {
+ --main_color : #FF6044;
+ --second_color : #121313; 
+ --third_color : #FFF2E1;
+ --fourth_color : greenyellow;
+}
+
+/* BODY */
+body {
+    background-color: var(--second_color);
+    color: var(--third_color);
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: var(--second_color) !important;
+    border-bottom: 2px solid var(--main_color);
+}
+
+.navbar .nav-link {
+    color: var(--third_color) !important;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: var(--main_color) !important;
+}
+
+.navbar .btn-danger {
+    background-color: var(--main_color);
+    border: none;
+}
+
+/* CONTAINER */
+.result-container {
+    width: 80%;
+    margin: 50px auto;
+}
+
+/* TABLE */
+.result-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+/* HEAD TABLE */
+.result-table thead {
+    background-color: var(--main_color);
+    color: white;
+}
+
+.result-table th {
+    padding: 15px;
+    text-align: center;
+}
+
+/* BODY TABLE */
+.result-table td {
+    padding: 12px;
+    text-align: center;
+    color: var(--third_color);
+}
+
+.result-table tr {
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.result-table tr:hover {
+    background-color: rgba(255, 96, 68, 0.1);
+}
+
+/* FOOTER */
+.footer{
+    margin-top: 46vh;
+}
+footer {
+    background-color: #0a0a0a;
+    color: var(--third_color);
+}

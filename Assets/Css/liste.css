@@ -1,0 +1,117 @@
+/* COLOR BASE */
+:root {
+ --main_color : #FF6044;
+ --second_color : #121313; 
+ --third_color : #FFF2E1;
+ --fourth_color : greenyellow;
+}
+
+/* BODY */
+body {
+    background-color: var(--second_color);
+    color: var(--third_color);
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: var(--second_color) !important;
+    border-bottom: 2px solid var(--main_color);
+}
+
+.navbar .nav-link {
+    color: var(--third_color) !important;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: var(--main_color) !important;
+}
+
+.navbar .btn-danger {
+    background-color: var(--main_color);
+    border: none;
+}
+
+/* TITRE */
+h2 {
+    text-align: center;
+    margin-top: 30px;
+    color: var(--main_color);
+}
+
+/* CANDIDAT CARD */
+.candidat-card {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 50px;
+}
+
+/* CARD ITEM */
+.candidat-item {
+    background: rgba(255, 255, 255, 0.05);
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 20px rgba(255, 96, 68, 0.2);
+    transition: 0.3s;
+}
+
+.candidat-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 40px rgba(255, 96, 68, 0.4);
+}
+
+/* IMAGE */
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* TEXT */
+.card-body h3 {
+    color: var(--main_color);
+    font-size: 20px;
+}
+
+.card-body p {
+    color: var(--third_color);
+    font-size: 14px;
+}
+
+/* BUTTON VOTE */
+.btn-vote {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: var(--main_color);
+    border: none;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-vote:hover {
+    background-color: var(--fourth_color);
+    color: black;
+}
+
+/* BUTTON DISABLE */
+.btn-disabled {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: gray;
+    border: none;
+    border-radius: 20px;
+    color: white;
+}
+
+/* FOOTER */
+footer {
+    background-color: #0a0a0a;
+    color: var(--third_color);
+    margin-top: 15vh;
+}

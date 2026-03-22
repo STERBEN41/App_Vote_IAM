@@ -1,0 +1,139 @@
+/* COLOR BASE */
+:root {
+ --main_color : #FF6044;
+ --second_color : #121313; 
+ --third_color : #FFF2E1;
+ --fourth_color : greenyellow;
+}
+
+/* BODY */
+body {
+    background-color: var(--second_color);
+    color: var(--third_color);
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: var(--second_color) !important;
+    border-bottom: 2px solid var(--main_color);
+}
+
+.navbar .nav-link {
+    color: var(--third_color) !important;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: var(--main_color) !important;
+}
+
+.navbar .btn-danger {
+    background-color: var(--main_color);
+    border: none;
+}
+
+/* LOGIN_BOX */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    width: 350px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 25px rgba(255, 96, 68, 0.2);
+    margin-top: 15vh;
+}
+
+.login-box h2 {
+    text-align: center;
+    color: var(--main_color);
+    margin-bottom: 30px;
+}
+
+.login-box:hover {
+    box-shadow: 0 0 40px rgba(255, 96, 68, 0.4);
+    transform: translateY(-5px);
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 10px;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid var(--third_color);
+    outline: none;
+    color: var(--third_color);
+}
+
+.input-box label {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    color: var(--third_color);
+    transition: 0.3s;
+    pointer-events: none;
+}
+
+
+/* ANIMATION LABEL */
+.input-box input:focus ~ label,
+.input-box input:valid ~ label {
+    top: -10px;
+    font-size: 12px;
+    color: var(--main_color);
+}
+
+/* CHECK_BOX */
+.remember-forgot {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.remember-forgot a {
+    color: var(--main_color);
+}
+
+/* BUTTON */
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--main_color);
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.login-box button:hover {
+    background-color: var(--fourth_color);
+    color: black;
+}
+
+/* REGISTER LINK */
+.register-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.register-link a {
+    color: var(--main_color);
+}
+
+/* FOOTER */
+footer {
+    background-color: #0a0a0a;
+    color: var(--third_color);
+}
