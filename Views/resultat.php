@@ -52,14 +52,6 @@ $resultats = $requete->fetchAll(PDO::FETCH_ASSOC);
                 <ul class="navbar-nav">
 
                     <li class="nav-item">
-                        <a class="nav-link" href="../Views/connexion.php">Connexion</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="../Views/inscription.php">Inscription</a>
-                    </li>
-
-                    <li class="nav-item">
                         <a class="nav-link" href="../Views/candidature.php">Candidater</a>
                     </li>
 

@@ -26,6 +26,8 @@ session_start();
             <div class="collapse navbar-collapse justify-content-end">
                 <ul class="navbar-nav">
 
+                    <?php 
+                        if(!isset($_SESSION['id_etudiant'])) { ?>
                     <li class="nav-item">
                         <a class="nav-link" href="/App_Vote/Views/connexion.php">Connexion</a>
                     </li>
@@ -33,6 +35,8 @@ session_start();
                     <li class="nav-item">
                         <a class="nav-link" href="/App_Vote/Views/inscription.php">Inscription</a>
                     </li>
+                    
+                    <?php } ?>
 
                     <?php 
                         if(isset($_SESSION['id_etudiant'])) { ?>
